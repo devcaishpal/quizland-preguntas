@@ -1,0 +1,15 @@
+{
+  "formato": "quizland-catalogo",
+  "paquetes": [
+    {
+      "id": "biblia-tanda-1",
+      "titulo": "Biblia: tanda extra 1",
+      "descripcion": "55 preguntas nuevas de todo el Antiguo y Nuevo Testamento.",
+      "categoria": "biblia",
+      "version": 1,
+      "archivo": "paquetes/biblia-tanda-1.txt",
+      "agregarA": "biblia",
+      "preguntas": 55
+    }
+  ]
+}
