@@ -19,6 +19,15 @@
       "version": 1,
       "archivo": "paquetes/genealogia-jacob.txt",
       "preguntas": 50
+    },
+    {
+      "id": "pactos-de-dios",
+      "titulo": "Los 7 pactos de Dios",
+      "descripcion": "13 preguntas sobre los pactos de Dios con Adán, Noé, Abraham, Jacob, Moisés, David y Jesús.",
+      "categoria": "biblia",
+      "version": 1,
+      "archivo": "paquetes/pactos-de-dios.txt",
+      "preguntas": 13
     }
   ]
 }
