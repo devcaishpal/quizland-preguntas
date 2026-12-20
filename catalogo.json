@@ -23,11 +23,11 @@
     {
       "id": "pactos-de-dios",
       "titulo": "Los 7 pactos de Dios",
-      "descripcion": "13 preguntas sobre los pactos de Dios con Adán, Noé, Abraham, Jacob, Moisés, David y Jesús.",
+      "descripcion": "20 preguntas para aprender los 7 pactos de Dios con la humanidad: con quién fue cada uno, en qué orden y en qué pasaje está.",
       "categoria": "biblia",
-      "version": 1,
+      "version": 2,
       "archivo": "paquetes/pactos-de-dios.txt",
-      "preguntas": 13
+      "preguntas": 20
     }
   ]
 }
