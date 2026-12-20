@@ -10,6 +10,15 @@
       "archivo": "paquetes/biblia-tanda-1.txt",
       "agregarA": "biblia",
       "preguntas": 55
+    },
+    {
+      "id": "genealogia-jacob",
+      "titulo": "La familia de Jacob",
+      "descripcion": "50 preguntas de la genealogía de Jacob: sus esposas, sus doce hijos, sus nietos y las tribus de Israel.",
+      "categoria": "biblia",
+      "version": 1,
+      "archivo": "paquetes/genealogia-jacob.txt",
+      "preguntas": 50
     }
   ]
 }
