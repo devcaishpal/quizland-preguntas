@@ -23,11 +23,11 @@
     {
       "id": "pactos-de-dios",
       "titulo": "Los 7 pactos de Dios",
-      "descripcion": "20 preguntas para aprender los 7 pactos de Dios con la humanidad: con quién fue cada uno, en qué orden y en qué pasaje está.",
+      "descripcion": "104 preguntas en 3 niveles: los 7 pactos de Dios y la genealogía de Adán a Jesús, hasta Mateo 1.",
       "categoria": "biblia",
-      "version": 2,
+      "version": 3,
       "archivo": "paquetes/pactos-de-dios.txt",
-      "preguntas": 20
+      "preguntas": 104
     }
   ]
 }

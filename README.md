@@ -66,8 +66,8 @@ Daniel
 |---|---|
 | `id` | Nombre único, sin espacios. No lo cambies después. |
 | `version` | **Súbelo (1 → 2 → 3…) cada vez que cambies el archivo.** Así la app avisa “Hay actualización”. |
-| `agregarA` | Opcional. `biblia`, `cultura`, `cuerpo` o `vida`: las preguntas se suman a ese banco incluido. Sin él, el paquete aparece como un banco aparte. |
-| `categoria` | `biblia`, `cultura`, `cuerpo`, `vida`, `otros`, o una nueva. |
+| `agregarA` | Opcional. `biblia`: las preguntas se suman al banco incluido La Biblia. Sin él, el paquete aparece como un banco aparte. |
+| `categoria` | `biblia`, `otros`, o una nueva. |
 | `categoriaNombre` | Solo para una categoría nueva: el nombre que se verá, por ejemplo `"Himnos"`. |
 
 Separa cada paquete con una coma dentro de `"paquetes": [ ... ]`. Si la app dice que el catálogo “no es válido”, casi siempre falta o sobra una coma.
